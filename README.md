@@ -3,7 +3,7 @@
 A curated, engineering-first reference list of **bench-tested IoT, Embedded Systems, Robotics, AgriTech, Industrial IoT (IIoT), and Edge AIoT hardware projects** with real sensor combinations, microcontroller recommendations, and Indian B.Tech / Diploma final-year build feasibility.
 
 Maintained by **[Avesh Technologies](https://aveshtech.in)** (Mohali / Chandigarh, India).
-Browse all **173+ complete hardware builds with BOMs, circuit diagrams & Viva packs** at **[aveshtech.in/projects](https://aveshtech.in/projects/)**.
+Browse all **172 complete hardware builds with BOMs, circuit diagrams & Viva packs** at **[aveshtech.in/projects](https://aveshtech.in/projects/)**.
 
 ---
 
@@ -116,10 +116,10 @@ Browse all **173+ complete hardware builds with BOMs, circuit diagrams & Viva pa
 
 ## About Avesh Technologies
 
-Built and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & engineering lab crafting 3D shadow projection lamps, custom 3D printed enclosures & decor, and 173+ ESP32, Arduino, ESP8266 & Raspberry Pi IoT hardware kits.
+Built and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & engineering lab crafting 3D shadow projection lamps, custom 3D printed enclosures & decor, and 172 ESP32, Arduino, ESP8266 & Raspberry Pi IoT hardware kits.
 
 - **Official Store:** https://aveshtech.in
-- **173+ IoT & Robotics Projects Hub:** https://aveshtech.in/projects/
+- **172 IoT & Robotics Projects Hub:** https://aveshtech.in/projects/
 - **Custom 3D Printing Quote Engine:** https://aveshtech.in/custom-3d-printing
 - **YouTube Demos & Bench Tests:** https://www.youtube.com/@AveshTechnologies
 - **LinkedIn:** https://www.linkedin.com/company/aveshtech-in/
