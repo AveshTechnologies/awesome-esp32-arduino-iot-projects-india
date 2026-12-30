@@ -94,6 +94,7 @@ Browse all **172 complete hardware builds with BOMs, circuit diagrams & Viva pac
 
 | Project | MCU | Key Hardware / Sensors | Difficulty | Build Details |
 | :--- | :--- | :--- | :--- | :--- |
+| Arduino 5-Finger Bionic Robotic Hand Kit | Arduino Uno R3 | 5x MG90S Metal Servos, Sensor Shield V5, Dyneema Tendons, 5V 3A PSU | Intermediate | [Kit Page](https://aveshtech.in/products/arduino-bionic-hand-robotics-kit/) · [Starter Repo](https://github.com/AveshTechnologies/arduino-5-finger-bionic-hand-robotics-kit) |
 | Raspberry Pi License Plate Recognition (ANPR) Smart Gate | Raspberry Pi 4 | Pi Camera, OpenCV + Tesseract OCR, Ultrasonic, SG90 Gate | Advanced | [Project Page](https://aveshtech.in/projects/raspberry-pi-license-plate-recognition-anpr-gate/) |
 | Edge AI Face Recognition Attendance System | Raspberry Pi 4 | Pi Camera / UVC Cam, 128-D Face Encoding + Blink Liveness | Advanced | [Project Page](https://aveshtech.in/projects/edge-ai-face-recognition-attendance-system/) |
 | AIoT Plant Leaf Disease & Chlorophyll Scanner | Raspberry Pi 4 | Pi Camera Macro Hood, MobileNetV2 TFLite, TCS3200 | Advanced | [Project Page](https://aveshtech.in/projects/aiot-plant-leaf-disease-chlorophyll-scanner/) |
