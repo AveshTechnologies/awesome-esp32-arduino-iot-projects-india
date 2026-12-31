@@ -3,7 +3,7 @@
 A curated, engineering-first reference list of **bench-tested IoT, Embedded Systems, Robotics, AgriTech, Industrial IoT (IIoT), and Edge AIoT hardware projects** with real sensor combinations, microcontroller recommendations, and Indian B.Tech / Diploma final-year build feasibility.
 
 Maintained by **[Avesh Technologies](https://aveshtech.in)** (Mohali / Chandigarh, India).
-Browse all **172 complete hardware builds with BOMs, circuit diagrams & Viva packs** at **[aveshtech.in/projects](https://aveshtech.in/projects/)**.
+Browse all **192 complete hardware builds with BOMs, circuit diagrams & Viva packs** at **[aveshtech.in/projects](https://aveshtech.in/projects/)**.
 
 ---
 
@@ -11,12 +11,43 @@ Browse all **172 complete hardware builds with BOMs, circuit diagrams & Viva pac
 
 | Microcontroller | Best Used For | Typical Sensor / Bus Interfaces | Project Hub |
 | :--- | :--- | :--- | :--- |
-| **ESP32** | Wi-Fi + BLE IoT, MQTT dashboards, dual-core FFT, RS485 Modbus, multi-sensor nodes | I2C, SPI, UART2, 12-bit ADC, Wi-Fi, BLE | [70 ESP32 Projects](https://aveshtech.in/projects/esp32/) |
+| **ESP32** | Wi-Fi + BLE IoT, MQTT dashboards, dual-core FFT, RS485 Modbus, multi-sensor nodes | I2C, SPI, UART2, 12-bit ADC, Wi-Fi, BLE | [92 ESP32 Projects](https://aveshtech.in/projects/esp32/) |
 | **Arduino Uno / Nano / Mega** | Robotics, motor control, PID control rigs, 5V sensor interfacing, TFT/servo projects | 5V GPIO, PWM, I2C, SPI, Hardware Timers | [65 Arduino Projects](https://aveshtech.in/projects/arduino/) |
 | **ESP8266 NodeMCU** | Budget Wi-Fi relays, overhead water tank pumps, LPG gas alerts, Blynk telemetry | Wi-Fi, I2C, SPI, 1x ADC | [29 ESP8266 Projects](https://aveshtech.in/projects/esp8266/) |
 | **Raspberry Pi 4 / Zero 2 W** | Offline OpenCV vision (ANPR, Face ID, PPE YOLO), offline voice AI, RTL-SDR | CSI Camera, HDMI, USB 3.0, Linux Python | [12 Raspberry Pi Projects](https://aveshtech.in/projects/raspberry-pi/) |
 
 > Full comparison guide: [ESP32 vs Arduino vs Raspberry Pi for College Projects](https://aveshtech.in/guides/esp32-vs-arduino-vs-raspberry-pi-college-projects/)
+
+---
+
+## Top 20 Flagship 3D-Enclosed IoT Project Kits (India — 2-Tier Pricing)
+
+Browse & filter all 20 kits by engineering branch and budget at **[aveshtech.in/top-20-iot-kits/](https://aveshtech.in/top-20-iot-kits/)** (also available as clean Markdown specs via [llms.txt](https://aveshtech.in/llms.txt)).
+
+> Free Pan-India Shipping on Orders ₹999+ (₹99 flat below ₹999) | ₹249 Partial COD Available | GST Invoice Provided | Pre-Dispatch WhatsApp Bench-Test Video
+
+| SKU | Kit Title | MCU | DIY Kit (3D-Enclosed) | Assembled (+₹899) |
+| :--- | :--- | :--- | ---: | ---: |
+| `AV-AG01` | [ESP32 Smart Irrigation & Capacitive Soil Moisture Automation Project Kit](https://aveshtech.in/projects/esp32-smart-irrigation-soil-moisture-kit/) | ESP32 | ₹3,899 | ₹4,798 |
+| `AV-SH02` | [ESP32 4-Channel Voice & App Smart Home Automation Kit (Alexa & Google Home)](https://aveshtech.in/projects/esp32-4-channel-smart-home-automation-kit/) | ESP32 | ₹3,499 | ₹4,398 |
+| `AV-EN03` | [IoT Smart Electricity Energy Meter Kit with Indian Tariff Billing (ESP32 + PZEM-004T)](https://aveshtech.in/projects/iot-smart-energy-meter-esp32-pzem-004t-kit/) | ESP32 | ₹4,499 | ₹5,398 |
+| `AV-HC04` | [IoT Patient Health Monitoring System Kit Heart Rate SpO2 & Temp (ESP32 + MAX30102)](https://aveshtech.in/projects/iot-patient-health-monitoring-esp32-max30102-kit/) | ESP32 | ₹3,499 | ₹4,398 |
+| `AV-WM05` | [IoT Waterproof Overhead Water Tank Level Monitor & Auto Pump Controller Kit (ESP32)](https://aveshtech.in/projects/iot-water-level-monitor-auto-pump-esp32-kit/) | ESP32 | ₹3,499 | ₹4,398 |
+| `AV-SC06` | [ESP32-CAM Smart Security Camera & WiFi Video Doorbell Kit with Telegram Alerts](https://aveshtech.in/projects/esp32-cam-smart-video-doorbell-security-kit/) | ESP32-CAM | ₹3,799 | ₹4,698 |
+| `AV-AQ07` | [IoT Air Quality Monitoring System PM2.5 PM10 & Gas Sensor Kit (ESP32 + PMS5003)](https://aveshtech.in/projects/iot-air-quality-monitoring-pm25-esp32-pms5003-kit/) | ESP32 | ₹7,499 | ₹8,398 |
+| `AV-WX08` | [IoT Weather Monitoring Station Kit Temp Humidity Pressure & Rain (ESP32 + BMP280)](https://aveshtech.in/projects/iot-weather-monitoring-station-esp32-bmp280-kit/) | ESP32 | ₹3,299 | ₹4,198 |
+| `AV-PK09` | [IoT Smart Car Parking System Kit with 4 Slots Automated Boom Gate & Web App (ESP32)](https://aveshtech.in/projects/iot-smart-car-parking-system-esp32-kit/) | ESP32 | ₹3,599 | ₹4,498 |
+| `AV-VT10` | [4G LTE GPS Vehicle Tracker & Automatic Accident Detection SOS Kit (ESP32 + Jio SIM)](https://aveshtech.in/projects/4g-gps-vehicle-tracker-accident-sos-esp32-kit/) | ESP32 | ₹5,499 | ₹6,398 |
+| `AV-SW11` | [IoT Smart Dustbin Project Kit with Ultrasonic Fill Level & Metal Servo Lid (ESP32)](https://aveshtech.in/projects/iot-smart-dustbin-ultrasonic-esp32-kit/) | ESP32 | ₹3,399 | ₹4,298 |
+| `AV-GS12` | [IoT LPG Gas Leakage Detector & Auto Exhaust Fan Cutoff Kit with Telegram Alert (ESP32)](https://aveshtech.in/projects/iot-lpg-gas-leakage-detector-esp32-mq6-kit/) | ESP32 | ₹3,299 | ₹4,198 |
+| `AV-AT13` | [RFID Smart Attendance System Kit with Instant Google Sheets Cloud Sync (ESP32 + RC522)](https://aveshtech.in/projects/rfid-attendance-system-esp32-google-sheets-kit/) | ESP32 | ₹2,999 | ₹3,898 |
+| `AV-DL14` | [Smart Keyless Door Lock Project Kit with RFID Keypad & 12V Solenoid Deadbolt (ESP32)](https://aveshtech.in/projects/smart-door-lock-rfid-keypad-esp32-kit/) | ESP32 | ₹4,099 | ₹4,998 |
+| `AV-FR15` | [IoT Fire Smoke Alarm & Automatic Water Sprinkler System Kit (ESP32 + Flame & MQ-2)](https://aveshtech.in/projects/iot-fire-smoke-automatic-sprinkler-esp32-kit/) | ESP32 | ₹3,499 | ₹4,398 |
+| `AV-WQ16` | [IoT Water Quality Monitoring System Kit pH TDS Turbidity & Temperature (ESP32)](https://aveshtech.in/projects/iot-water-quality-monitoring-ph-tds-esp32-kit/) | ESP32 | ₹6,199 | ₹7,098 |
+| `AV-SL17` | [Dual-Axis Smart Solar Tracker Project Kit with IoT Power Monitoring (ESP32 + INA219)](https://aveshtech.in/projects/dual-axis-smart-solar-tracker-esp32-ina219-kit/) | ESP32 | ₹4,699 | ₹5,598 |
+| `AV-WS18` | [IoT Elderly Fall Detection & Women Safety GPS SOS Wearable Device Kit (ESP32 + MPU6050)](https://aveshtech.in/projects/iot-fall-detection-women-safety-sos-esp32-kit/) | ESP32 | ₹3,799 | ₹4,698 |
+| `AV-AI19` | [Edge AI TinyML Predictive Maintenance Motor Vibration & Fault Detection Kit (ESP32-S3)](https://aveshtech.in/projects/edge-ai-tinyml-predictive-maintenance-esp32-s3-kit/) | ESP32-S3 | ₹3,999 | ₹4,898 |
+| `AV-LR20` | [Solar Powered Long Range LoRa Smart Agriculture Sensor Kit 865MHz India (ESP32 + SX1276)](https://aveshtech.in/projects/solar-lora-smart-agriculture-865mhz-india-esp32-kit/) | ESP32 | ₹6,899 | ₹7,798 |
 
 ---
 
@@ -117,10 +148,11 @@ Browse all **172 complete hardware builds with BOMs, circuit diagrams & Viva pac
 
 ## About Avesh Technologies
 
-Built and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & engineering lab crafting 3D shadow projection lamps, custom 3D printed enclosures & decor, and 172 ESP32, Arduino, ESP8266 & Raspberry Pi IoT hardware kits.
+Built and bench-tested at **Avesh Technologies** (Mohali / Chandigarh, India) — maker workshop & engineering lab crafting 3D shadow projection lamps, custom 3D printed enclosures & decor, and 192 ESP32, Arduino, ESP8266 & Raspberry Pi IoT hardware kits.
 
 - **Official Store:** https://aveshtech.in
-- **172 IoT & Robotics Projects Hub:** https://aveshtech.in/projects/
+- **Top 20 Flagship 3D-Enclosed IoT Kits:** https://aveshtech.in/top-20-iot-kits/
+- **192 IoT & Robotics Projects Hub:** https://aveshtech.in/projects/
 - **Custom 3D Printing Quote Engine:** https://aveshtech.in/custom-3d-printing
 - **YouTube Demos & Bench Tests:** https://www.youtube.com/@AveshTechnologies
 - **LinkedIn:** https://www.linkedin.com/company/aveshtech-in/
